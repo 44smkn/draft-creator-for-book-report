@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# mastra
+output.txt
+.mastra
+.env.development
+.env
+*.db
+*.db-*
+

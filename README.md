@@ -11,6 +11,7 @@
 
 <https://mastra.ai/ja/docs/frameworks/web-frameworks/vite-react>
 
-```
-
+```console
+❯ npm install mastra@latest @mastra/core@latest @mastra/libsql@latest @mastra/client-js@latest
+❯ npx mastra@latest init --dir . --components agents,tools --example --llm google
 ```
