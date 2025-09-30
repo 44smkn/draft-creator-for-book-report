@@ -36,3 +36,42 @@ Add the following line to package.json
   }
 }
 ```
+
+Add some files
+
+- `lib/mastra.ts`
+- `app/routes.ts`
+
+<https://reactrouter.com/upgrading/component-routes>
+
+```
+❯ npm install -D @react-router/dev
+❯ npm install @react-router/node
+```
+
+Changed vite.config.ts
+
+```diff
+-import react from '@vitejs/plugin-react'
++import { reactRouter } from "@react-router/dev/vite";
+import { defineConfig } from "vite";
+
+
+export default defineConfig({
+  plugins: [
+-    react()
++    reactRouter()
+  ],
+});
+```
+
+Add `react-router.config.ts`.
+
+```ts
+import type { Config } from "@react-router/dev/config";
+
+export default {
+  appDirectory: "app",
+  ssr: false,
+} satisfies Config;
+```
